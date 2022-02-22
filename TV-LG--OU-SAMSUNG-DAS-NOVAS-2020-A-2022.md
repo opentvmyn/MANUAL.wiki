@@ -1,3 +1,7 @@
+
+DUVIDAS CHAME NO WHATSAPP (64) 99917-1156 OU 📲 https://wa.me/5564999171156
+
+
 Instalação do aplicativo IPTV SMARTERS ou BMTV TVS LG OU SAMSUNG 
 
 Siga o passo a passo abaixo para fazer a instalação.
