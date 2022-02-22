@@ -24,7 +24,8 @@ D- Na quarta linha coloque: URL LINK http://zeusplay.life:80
 
 FOTOS DOS APP : 
 
-![channels4_profile](https://user-images.githubusercontent.com/100235120/155211774-f4b7b777-4618-43d2-aed0-77348c882f4f.jpg)
+![LOGOOO](https://user-images.githubusercontent.com/100235120/155213568-0912c41f-6df0-4a1c-9a6d-dd9eca037acc.png)
+
 
 
 
