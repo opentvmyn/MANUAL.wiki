@@ -1,4 +1,5 @@
 Instalação do aplicativo IPTV SMARTERS ou BMTV TVS LG OU SAMSUNG 
+
 Siga o passo a passo abaixo para fazer a instalação.
 
 TUTORIAL – IPTV Smarters OU BM TV 
