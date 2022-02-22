@@ -26,6 +26,9 @@ Siga o passo a passo abaixo para fazer a instalação.
 
 
 
+
+VIDEO DA EXPLICAÇÃO:
+
 https://user-images.githubusercontent.com/100235120/155209316-f5ca8f09-2011-43df-9d60-4fd992bed554.mp4
 
 
