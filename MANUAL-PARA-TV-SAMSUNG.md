@@ -1,5 +1,5 @@
 
-Instalação do aplicativo SMART STB OU SMART UP 
+Instalação do aplicativo SMART STB OU    ** SMART UP PARA TVS MAIS ATUALIZADAS.**
 Siga o passo a passo abaixo para fazer a instalação.
 
 1° Abra o menu de configuração da sua TV.
@@ -24,5 +24,8 @@ Siga o passo a passo abaixo para fazer a instalação.
 
 ![hqdefault](https://user-images.githubusercontent.com/100235120/155208123-6078a30b-f953-4126-9441-fb98dd75a263.jpg)
 
+
+
+https://user-images.githubusercontent.com/100235120/155209316-f5ca8f09-2011-43df-9d60-4fd992bed554.mp4
 
 
