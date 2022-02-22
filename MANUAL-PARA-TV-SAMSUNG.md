@@ -1,4 +1,9 @@
 
+DUVIDAS CHAME NO WHATSAPP (64) 99917-1156 OU 📲 https://wa.me/5564999171156
+
+
+
+
 Instalação do aplicativo SMART STB OU    ** SMART UP PARA TVS MAIS ATUALIZADAS.**
 Siga o passo a passo abaixo para fazer a instalação.
 
