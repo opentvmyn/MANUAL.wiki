@@ -11,6 +11,16 @@ D- Na quarta linha coloque: URL LINK http://zeusplay.life:80
 2- Aperte em ADD USER e prontinho
 
 
+
+
+
+
+
+
+
+
+
+
 FOTOS DOS APP : 
 
 ![channels4_profile](https://user-images.githubusercontent.com/100235120/155211774-f4b7b777-4618-43d2-aed0-77348c882f4f.jpg)
