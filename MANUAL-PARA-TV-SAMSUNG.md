@@ -17,6 +17,12 @@ Siga o passo a passo abaixo para fazer a instalação.
 7° Abra seu Smart STB ou Smart UP Na loja de aplicativos e Escolha a Linguagem que preferir.
 
 8° coloque seu usuario e senha é faça o login.
-![unnamed](https://user-images.githubusercontent.com/100235120/155207667-860609e0-1109-408a-9447-9de800202c88.png
-![D_NQ_NP_758294-MLB45363046368_032021-O](https://user-images.githubusercontent.com/100235120/155207890-f5d53e7a-c355-42cd-bc71-4c6bd59edb42.jpg)
-)
+
+![D_NQ_NP_758294-MLB45363046368_032021-O](https://user-images.githubusercontent.com/100235120/155208010-64be9e65-53ca-41f2-92a7-5899b57c4bdf.jpg)
+
+
+
+![hqdefault](https://user-images.githubusercontent.com/100235120/155208123-6078a30b-f953-4126-9441-fb98dd75a263.jpg)
+
+
+
