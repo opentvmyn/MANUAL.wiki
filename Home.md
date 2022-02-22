@@ -13,7 +13,11 @@ D- Na quarta linha coloque: URL LINK http://zeusplay.life:80
 
 FOTOS DOS APP : 
 
-![channels4_profile](https://user-images.githubusercontent.com/100235120/155210734-bdc59f43-3c4c-4bdc-b639-dd7f455972eb.jpg)
+![channels4_profile](https://user-images.githubusercontent.com/100235120/155211774-f4b7b777-4618-43d2-aed0-77348c882f4f.jpg)
+
+
+
+
 
 
 
